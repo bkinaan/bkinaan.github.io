@@ -38,32 +38,36 @@ export default function Jobs() {
       <>
         <ul className="list-disc pl-5">
           <li>
-            Investigate data discrepancies across all production systems by
-            querying and cross-referencing multiple sources to determine root
-            cause, resolving approximately 20 issues per month
+            Reconcile business data across 10+ production systems using SQL to
+            diagnose root causes of recurring failures and reduce repeat issues
           </li>
           <li>
-            Translate operational needs into requirements and prioritize the
-            backlog for an internal trade workflow management platform, driving
-            delivery of 60+ features in 8 months
+            Analyze operational and incident data to identify recurring failure
+            patterns and trends
           </li>
           <li>
-            Build internal Python and Bash scripting tools to automate
-            investigation steps
+            Document data findings in structured written reports with clear
+            recommendations for development teams to drive improvements in
+            automation flow
           </li>
           <li>
-            Serve as subject-matter expert across industry-standard and internal
-            production systems, partnering with numerous departments to
-            proactively identify and drive improvements
+            Build Python and Bash tools to extract targeted datasets and
+            automate recurring analysis, improving efficiency and consistency of
+            investigations
           </li>
           <li>
-            Facilitate collaboration across support, development, and business
-            teams to resolve cross-departmental issues faster, reducing repeat
-            escalations
+            Translate end-user needs into clear requirements and prioritize the
+            backlog for an internal workflow platform, delivering 60+ features
+            in 8 months while improving action accuracy and auditability
           </li>
           <li>
-            Use Claude AI to analyze relevant data during investigations, draft
-            postmortems, and cut review time with all outputs verified manually
+            Track recurring failure trends over time to establish baselines and
+            measure whether fixes reduce repeat issues, collaborating with
+            development and business teams
+          </li>
+          <li>
+            Leverage Claude AI to accelerate data analysis, and postmortem
+            drafting, with all outputs manually validated to reduce review time
           </li>
         </ul>
       </>
